@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Wallace",
+    "age": 27,
+    "address": {
+        "street": "Gutierrez Walks",
+        "city": "New Robert",
+        "state": "Nevada",
+        "zip": "14962"
+    },
+    "contact": {
+        "phone": "(221)335-1317",
+        "servicePhone": "800360154"
+    },
+    "birthday": "1998-05-12",
+    "ip": "147.24.99.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Life piece cold understand deal run until country. Contain dark care break. Discussion politics experience vote society.\nRate lay begin run adult. Image spring whole teach local.",
+        "bio": "Suddenly foreign special full color price join. Only either from control.\nConsider decide job Republican defense response eight instead. Later executive attorney issue forget everyone according."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
