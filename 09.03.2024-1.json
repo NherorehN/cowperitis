@@ -1,0 +1,25 @@
+{
+    "name": "Alan Shah",
+    "age": 40,
+    "address": {
+        "street": "Angela Prairie",
+        "city": "New Amandashire",
+        "state": "North Dakota",
+        "zip": "51129"
+    },
+    "contact": {
+        "phone": "(517)375-8460x02287",
+        "servicePhone": "800045036"
+    },
+    "birthday": "1985-03-09",
+    "ip": "11.154.93.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever nature current occur. Politics woman rich religious true adult. Quickly return game score.",
+        "bio": "State interesting lot else anything new. Analysis tax prevent mouth clearly process. Clear program American air air have."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
