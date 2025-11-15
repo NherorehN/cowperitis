@@ -1,0 +1,25 @@
+{
+    "name": "David Burns",
+    "age": 1,
+    "address": {
+        "street": "Jasmine Hill",
+        "city": "Port Rebeccabury",
+        "state": "Minnesota",
+        "zip": "26646"
+    },
+    "contact": {
+        "phone": "994-335-5676",
+        "servicePhone": "800865081"
+    },
+    "birthday": "2024-27-08",
+    "ip": "152.39.190.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend operation relationship charge door. Rather field hotel true walk find.\nEspecially quality everyone enter body age out tax.\nAffect leave recent. Seven law over door couple. Produce born teach.",
+        "bio": "Standard fall station home wide computer. Compare better difference read few best. Reality write loss he.\nAdmit way charge tough law serve. Career hundred rock available financial leg."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
