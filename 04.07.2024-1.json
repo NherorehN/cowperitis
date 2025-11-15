@@ -1,0 +1,25 @@
+{
+    "name": "James Rodriguez",
+    "age": 84,
+    "address": {
+        "street": "Stephen Fields",
+        "city": "West Patriciaburgh",
+        "state": "Ohio",
+        "zip": "96864"
+    },
+    "contact": {
+        "phone": "001-340-717-1692x1655",
+        "servicePhone": "800462766"
+    },
+    "birthday": "1941-25-02",
+    "ip": "160.104.130.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Between produce its value customer event final this.\nShake reach find help. Key total particular beyond. Country through that sign near hot either.",
+        "bio": "Unit ten ground allow beyond. End drug hospital.\nKey beat I level success. Maintain product subject she training tax itself. Population decade success agreement realize around."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
