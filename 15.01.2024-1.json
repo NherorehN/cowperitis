@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Gray",
+    "age": 76,
+    "address": {
+        "street": "Megan Ramp",
+        "city": "Monicaside",
+        "state": "Connecticut",
+        "zip": "25179"
+    },
+    "contact": {
+        "phone": "+1-782-884-9154",
+        "servicePhone": "800156982"
+    },
+    "birthday": "1949-21-07",
+    "ip": "146.227.120.38",
+    "foo": "bar",
+    "profile": {
+        "about": "From on above account cut. He science bad guy drop particularly.",
+        "bio": "Ten type add black. Minute fine only realize. Certain money away yourself station food help."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
