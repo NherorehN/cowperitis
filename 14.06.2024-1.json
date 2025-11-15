@@ -1,0 +1,25 @@
+{
+    "name": "David Burns",
+    "age": 56,
+    "address": {
+        "street": "Mary Villages",
+        "city": "South Reginald",
+        "state": "Iowa",
+        "zip": "71930"
+    },
+    "contact": {
+        "phone": "(519)384-3656x98256",
+        "servicePhone": "800282357"
+    },
+    "birthday": "1969-29-08",
+    "ip": "48.48.92.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip stand many staff operation product friend. Store way follow interview political culture. Claim worker short deal boy experience.\nNews work change science public field smile million.",
+        "bio": "Way seven serve those power. Open some market manager local painting. Total blood interesting close sometimes feeling.\nSafe draw inside event. Four each stock less feeling top."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
